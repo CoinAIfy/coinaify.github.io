@@ -1,0 +1,22 @@
+COINAIFY WEBSITE RELEASE CANDIDATE V16 — STATIC VALIDATION
+Seven pages generated and verified: index, subscribe, support, troubleshooting, privacy, terms, licenses
+All website pages marked noindex,nofollow for review.
+All obsolete free-trial, previous price and Gemini 2.0 strings absent.
+New introductory and regular prices verified on homepage, pricing page and Terms.
+Native Smart App Banner metadata retained on index: app-id=6760626699.
+Exact App Store URL confirmed across 31 download links.
+All 251 relative navigation, asset and anchor targets validated.
+One primary heading per page; unique element IDs across each page.
+All 71 license package rows preserved across four license groups.
+Shared CSS responsive breakpoints present; JavaScript parses successfully.
+Generated coin and banknote backgrounds included.
+Eight updated owner-approved promotional gallery images included in the intended discovery order. Owner-approved hero and exact original wordmark integrated; two dedicated feature photographs and owner-supplied feature copy verified. Every App Store download link uses the original Apple-supplied SVG. Requested line breaks verified in the offer, pricing, Lifetime card and shared footer. 2027 copyright checked. New app icon, clean wordmark, favicon and manifest references verified across all seven pages.
+Shared review banner removed; promo control stacked under the App Store badge; approved MP4 referenced; refund FAQs removed from Support and Pro Pricing; support contact copy and troubleshooting link updated; Terms review notice and direct Contact footer links removed.
+V13: requested Licenses notice removed; 71 package rows preserved.
+V14: metallic-gold hero word styling and new verified flash-control screenshot; CSS arrow retained at flash button.
+V15: added gradient painting allowance and balanced margin compensation to prevent clipping the final e; visual verification pending; introductory offer appended as the eighth gallery slide.
+V16: fourth troubleshooting step explains force-closing and reopening CoinAIfy if the scan screen freezes.
+Original Scan Troubleshooting copy recovered from the prior discussion and preserved; linked from Support and the shared footer.
+New owner-provided actual device screenshot included with a CSS-only arrow pointing to the flash control.
+Visual browser QA, iOS Smart App Banner behavior, production routes, external-link behavior and performance were NOT verified because browser access and local preview were blocked.
+RELEASE CANDIDATE: noindex retained until owner signoff. Privacy review notice remains; license review notice removed at owner request, but dependency verification remains pending; confirm legal and deployment readiness before publishing.
