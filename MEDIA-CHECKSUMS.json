@@ -1,0 +1,72 @@
+[
+  {
+    "Source": "2Appss_1284x2778.png",
+    "Asset": "screen-01-two-apps.png",
+    "Bytes": 4181855,
+    "SHA256": "355E6410846EFFF850C8B423D76051F22B17874B3EF6619A50DE037FEB37BFD4",
+    "Identical": true
+  },
+  {
+    "Source": "EASYtoUSE_1284x2778.png",
+    "Asset": "screen-02-easy-to-use.png",
+    "Bytes": 2888790,
+    "SHA256": "A1DCBFBA5F81EFAA62A1B667BF40E88A0CDD3A162548EC2485A44B685F80D03A",
+    "Identical": true
+  },
+  {
+    "Source": "Rare-AAA_1284x2778.png",
+    "Asset": "screen-03-rare-coins.png",
+    "Bytes": 3836405,
+    "SHA256": "62796CDBC9C0D77DB271AFC05770F59C88EF56F1151BD21D7206876684875A8C",
+    "Identical": true
+  },
+  {
+    "Source": "Banknote_1_1284x2778.png",
+    "Asset": "screen-04-banknote-intelligence.png",
+    "Bytes": 2681165,
+    "SHA256": "BE064C24C659CD53297340D85ADE1E0199A9C4A2FDCB0E1A826860B1296B4BF1",
+    "Identical": true
+  },
+  {
+    "Source": "Dealers_1_1284x2778.png",
+    "Asset": "screen-05-dealers.png",
+    "Bytes": 2986236,
+    "SHA256": "BAF9FD580F5B99E738EB5081E2F2B2723C8DD2E1F6F16B2992892CAE80E13EE4",
+    "Identical": true
+  },
+  {
+    "Source": "Share-Results_2_1284x2778.png",
+    "Asset": "screen-06-share-results.png",
+    "Bytes": 2746137,
+    "SHA256": "1640C6E3B34845454F7D7A23C4AAC6BA91A3B8C1E9EA121DE2CFE9B1BAA9DBC1",
+    "Identical": true
+  },
+  {
+    "Source": "FAMILY_1284x2778.png",
+    "Asset": "screen-07-family-sharing.png",
+    "Bytes": 2318513,
+    "SHA256": "6ED8481CA502DF96C96EBF6A1DB24BA7A2F8648CBD9B40F391ABA5F1E7CFB43D",
+    "Identical": true
+  },
+  {
+    "Source": "CoinAIfy-Promo-V1-Approved-End-Screen.mp4",
+    "Asset": "coinaify-promo.mp4",
+    "Bytes": 14484455,
+    "SHA256": "16F39D0CE8A7F4C23CCD12B9AE8E9FA087CAF2BB95319BB373E51911AA97B185",
+    "Identical": true
+  },
+  {
+    "Source": "coinaify-flash.png",
+    "Asset": "scan-troubleshooting-light.png",
+    "Bytes": 778992,
+    "SHA256": "E99C1F6B7F07ED7C40AFE509F0E0DB637D35FB202939AE558FDC449840DFE5B1",
+    "Identical": true
+  },
+  {
+    "Source": "CoinAIfy-Introductory-Offer-Refreshed-1284x2778.png",
+    "Asset": "screen-08-intro-offer.png",
+    "Bytes": 3170250,
+    "SHA256": "EB6E22263C92B22843BDEC597AC61F75478755D2C0A3AA26B640C77A2D85797E",
+    "Identical": true
+  }
+]

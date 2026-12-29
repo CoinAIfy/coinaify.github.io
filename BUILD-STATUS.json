@@ -1,0 +1,47 @@
+{
+  "pages": [
+    "index",
+    "subscribe",
+    "support",
+    "troubleshooting",
+    "privacy",
+    "terms",
+    "licenses"
+  ],
+  "downloadLink": "https://apps.apple.com/us/app/coinaify-coin-identifier/id6760626699",
+  "licenseRows": 71,
+  "media": {
+    "hero": true,
+    "banknotes": true,
+    "favicons": [
+      "favicon.ico",
+      "favicon-16x16.png",
+      "favicon-32x32.png",
+      "apple-touch-icon.png",
+      "android-chrome-192x192.png",
+      "android-chrome-512x512.png",
+      "site.webmanifest"
+    ],
+    "features": [
+      "feature-coins.jpg",
+      "feature-banknotes.jpg"
+    ],
+    "wordmark": "coinaify-wordmark.png",
+    "icon": "app-icon.png",
+    "badge": "app-store-badge.svg",
+    "promo": "coinaify-promo.mp4",
+    "scanHelpPhoto": "scan-troubleshooting-light.png",
+    "screens": [
+      "screen-01-two-apps.png",
+      "screen-02-easy-to-use.png",
+      "screen-03-rare-coins.png",
+      "screen-04-banknote-intelligence.png",
+      "screen-05-dealers.png",
+      "screen-06-share-results.png",
+      "screen-07-family-sharing.png",
+      "screen-08-intro-offer.png"
+    ]
+  },
+  "previewNoindex": true,
+  "releaseCandidate": true
+}
