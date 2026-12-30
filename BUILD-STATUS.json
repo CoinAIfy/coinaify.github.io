@@ -30,7 +30,7 @@
     "icon": "app-icon.png",
     "badge": "app-store-badge.svg",
     "promo": "coinaify-promo.mp4",
-    "scanHelpPhoto": "scan-troubleshooting-light.png",
+    "scanHelpPhoto": "scan-troubleshooting-light-v20.png",
     "screens": [
       "screen-01-two-apps.png",
       "screen-02-easy-to-use.png",
@@ -40,7 +40,8 @@
       "screen-06-share-results.png",
       "screen-07-family-sharing.png",
       "screen-08-intro-offer.png"
-    ]
+    ],
+    "demo": "coinaify-in-action-v20.mp4"
   },
   "previewNoindex": true,
   "releaseCandidate": true

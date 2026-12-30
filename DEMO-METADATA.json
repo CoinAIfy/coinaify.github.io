@@ -1,0 +1,26 @@
+{
+  "durationSeconds": 47.95,
+  "tracks": [
+    {
+      "type": "vide",
+      "codec": "avc1",
+      "width": 1206,
+      "height": 2622
+    },
+    {
+      "type": "soun",
+      "codec": "mp4a",
+      "width": 0,
+      "height": 0
+    }
+  ],
+  "frontLoadedMetadata": true,
+  "atoms": [
+    "ftyp",
+    "uuid",
+    "moov",
+    "free",
+    "mdat"
+  ],
+  "fileBytes": 65114924
+}
