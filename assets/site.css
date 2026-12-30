@@ -117,3 +117,6 @@ dialog{border:1px solid var(--line);border-radius:19px;background:#0b1626;color:
 }
 
 /* V15: compensate for tight headline tracking so the gradient includes the complete final glyph. */
+
+/* Homepage preview heading: use the approved transparent wordmark inline. */
+.sectionhead .gallery-heading .gallery-wordmark{display:inline-block;width:4.15em;max-width:100%;height:auto;vertical-align:-.30em;object-fit:contain}
