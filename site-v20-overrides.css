@@ -1,0 +1,13 @@
+/* V20: only loaded by the homepage and troubleshooting page. */
+@media(min-width:721px){
+  .hero-copy{padding:44px 0 62px}
+  .hero-actions{gap:12px}
+}
+@media(max-width:720px){
+  .hero-copy{padding-top:28px}
+  .hero-actions{gap:10px}
+}
+.hero-actions .play{width:min(270px,100%);min-width:0}
+#demo .dialog-close{min-width:44px;min-height:44px}
+#demo .promo-video{aspect-ratio:auto;max-height:64vh;min-height:120px}
+.light-arrow{left:55.5%;top:5.05%;width:27.5%}
